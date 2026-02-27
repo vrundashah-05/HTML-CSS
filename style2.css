@@ -1,0 +1,663 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*header*/
+header {
+    background-color: rgb(5, 16, 49);
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+
+    .logo {
+        h1 {
+            color: white;
+            padding: 10px;
+        }
+    }
+
+    nav {
+        ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+
+
+            li {
+                padding: 20px;
+
+                a {
+                    text-decoration: none;
+                    color: white;
+                    text-transform: uppercase;
+                }
+
+                .drop_menu {
+                    background-color: rgba(255, 255, 255, 0.8);
+                    position: absolute;
+                    z-index: 1;
+                    top: 100%;
+                    left: 50%;
+                    text-align: center;
+                    justify-content: space-around;
+                    flex-direction: column;
+                    padding: 10px;
+                    display: none;
+                    width: 200px;
+
+
+                    li {
+                        width: 150px;
+                        padding: 12px 0px;
+
+                        border-bottom: 1px solid black;
+
+                    }
+
+                    a {
+                        color: black;
+
+                    }
+
+
+                }
+
+                .persons {
+                    background-color: rgba(255, 255, 255, 0.8);
+                    position: absolute;
+                    z-index: 1;
+                    top: 100%;
+                    left: 65%;
+                    text-align: center;
+                    justify-content: space-around;
+                    flex-direction: column;
+                    padding: 10px;
+                    display: none;
+
+
+
+
+
+                    li {
+                        width: 75px;
+                        padding: 12px 0;
+                        border-bottom: 1px solid black;
+
+
+
+                    }
+
+                    a {
+                        color: black;
+
+
+                    }
+
+                    .when {
+                        background-color: rgba(255, 255, 255, 0.8);
+
+                        position: absolute;
+                        z-index: 1;
+                        top: 0%;
+                        left: 100%;
+                        text-align: center;
+                        justify-content: space-around;
+                        flex-direction: column;
+                        padding: 10px;
+                        padding-top: 30px;
+
+
+
+
+                        .time {
+                            background-color: rgba(255, 255, 255, 0.8);
+                            position: absolute;
+                            z-index: 1;
+                            top: 0%;
+                            left: 100%;
+                            text-align: center;
+                            justify-content: space-around;
+                            flex-direction: column;
+                            padding: 10px;
+                            padding-top: 20px;
+
+
+
+                        }
+
+                    }
+                }
+
+            }
+
+        }
+    }
+}
+
+
+
+
+.menu:hover .drop_menu {
+    display: block;
+}
+
+.booktable:hover .persons {
+    display: block;
+}
+
+/*header*/
+
+.perfection {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(5, 16, 49);
+    position: relative;
+
+    p {
+        font-size: 50px;
+        text-transform: uppercase;
+        color: white;
+        text-align: center;
+        padding-top: 50px;
+
+
+
+    }
+
+    .p1 {
+        padding-top: 2px;
+    }
+
+    h3 {
+        text-align: center;
+        color: white;
+        text-transform: capitalize;
+        font-weight: bold;
+    }
+
+
+
+    img {
+        width: 45%;
+        height: 500px;
+        position: absolute;
+        top: 200px;
+        left: 28%;
+
+
+
+
+    }
+}
+
+.ourstory {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(33, 39, 58);
+    position: relative;
+    overflow-x: hidden;
+
+    .story {
+        color: white;
+        font-size: 60px;
+        margin-left: 250px;
+        padding-top: 150px;
+        text-transform: uppercase;
+
+
+    }
+
+    .p2 {
+        color: white;
+        margin-left: 250px;
+        font-size: 24px;
+        padding-top: 20px;
+    }
+
+    .learn {
+        margin-top: 20px;
+
+        button {
+            margin-left: 250px;
+            padding: 10px;
+            font-size: 20px;
+            background-color: yellow;
+
+        }
+    }
+
+    .storyimg {
+        position: absolute;
+        bottom: 0;
+        left: 60%;
+        transform: translateX(-30%);
+        animation: move-to-center 2s infinite;
+
+        img {
+            width: 350x;
+            margin-left: 35%;
+            height: 500px;
+            margin-top: 100px;
+
+        }
+
+    }
+
+    .storyimg2 {
+        position: absolute;
+        right: 0;
+        animation: move-to-left 2s infinite;
+
+        img {
+            width: 300px;
+            margin-left: 85%;
+            height: 450px;
+            margin-top: -150px;
+
+        }
+
+    }
+
+}
+
+@keyframes move-to-center {
+    0% {
+        bottom: 0;
+        transform: translateX(-40%);
+    }
+
+    100% {
+        bottom: 0;
+        transform: translateX(-40%) translateY(-30%);
+    }
+}
+
+@keyframes move-to-left {
+    0% {
+        right: 0;
+
+    }
+
+    100% {
+        right: 13%;
+        transform: translateX(-30%);
+    }
+
+}
+
+.menu2 {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(5, 16, 49);
+    position: relative;
+
+
+    h1 {
+        color: white;
+        text-transform: uppercase;
+        text-align: center;
+        padding-top: 30px;
+        font-size: 50px;
+
+    }
+
+    .p3 {
+        text-align: center;
+        color: white;
+        text-transform: capitalize;
+        font-size: 20px;
+    }
+
+    .d_menuleft {
+        img {
+            width: 400px;
+            height: 500px;
+            position: absolute;
+            left: 250px;
+            top: 150px;
+        }
+
+    }
+
+    .d_menuright {
+        text-align: center;
+        color: white;
+        font-size: 22px;
+        position: absolute;
+        left: 55%;
+        top: 150px;
+        text-align: start;
+
+        h1 {
+            text-decoration: underline;
+        }
+
+        p {
+            font-size: 24px;
+            padding: 10px 0px;
+            text-transform: capitalize;
+        }
+
+        h5 {
+            font-size: 20px;
+        }
+
+
+
+    }
+}
+
+.drinks {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(33, 39, 58);
+    position: relative;
+
+    .demo {
+        text-align: center;
+        color: white;
+        font-size: 22px;
+        position: absolute;
+        left: 300px;
+        top: 50px;
+        text-align: start;
+
+        h1 {
+            text-decoration: underline;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        p {
+            font-size: 30px;
+            padding: 10px 0px;
+            text-transform: capitalize;
+        }
+
+        h5 {
+            font-size: 18px;
+        }
+    }
+
+    .top {
+
+        img {
+            width: 330px;
+            height: 330px;
+            position: absolute;
+            left: 55%;
+            top: 20px;
+            animation: scaleimage 2s infinite;
+        }
+    }
+
+    .desserts {
+        text-align: center;
+        color: white;
+        font-size: 22px;
+        position: absolute;
+        left: 300px;
+        top: 400px;
+        text-align: start;
+
+        h1 {
+            text-align: center;
+            text-transform: uppercase;
+            text-decoration: underline;
+        }
+
+        p {
+            font-size: 28px;
+            padding: 5px 0px;
+        }
+    }
+
+    .left {
+        img {
+            width: 330px;
+            height: 350px;
+            position: absolute;
+            left: 70%;
+            top: 355px;
+            animation: scaleimage 2s infinite;
+        }
+    }
+}
+
+@keyframes scaleimage {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(0.7);
+    }
+
+    100% {
+        transform: scale(1);
+
+    }
+
+}
+
+.chef {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(5, 16, 49);
+    position: relative;
+
+    h1 {
+        color: white;
+        font-size: 50px;
+        text-transform: uppercase;
+        position: absolute;
+        left: 200px;
+        top: 100px;
+    }
+
+    p {
+        color: white;
+        position: absolute;
+        left: 55%;
+        top: 80px;
+        font-size: 22px;
+    }
+
+    .cafe {
+        img {
+            width: 70%;
+            height: 400px;
+            position: absolute;
+            top: 270px;
+            left: 230px;
+        }
+    }
+}
+
+.reviews {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(33, 39, 58);
+    position: relative;
+
+    h1 {
+
+        color: white;
+        position: absolute;
+        top: 100px;
+        left: 38%;
+        text-transform: uppercase;
+        font-size: 50px;
+    }
+
+    p {
+        color: white;
+        position: absolute;
+        top: 155px;
+        left: 44%;
+        text-transform: capitalize;
+        font-size: 20px;
+    }
+
+    .customer {
+        width: 500px;
+        height: 250px;
+        position: absolute;
+        left: 230px;
+        top: 260px;
+        border: 2px solid white;
+
+        .icons {
+            color: goldenrod;
+            position: absolute;
+            top: 30px;
+            left: 20px;
+            font-size: 25px;
+
+
+        }
+
+        p {
+            position: absolute;
+            left: 20px;
+            top: 100px;
+        }
+    }
+
+    .customer2 {
+        width: 500px;
+        height: 250px;
+        position: absolute;
+        left: 50%;
+        top: 260px;
+        border: 2px solid white;
+
+        .icons2 {
+            color: goldenrod;
+            position: absolute;
+            top: 30px;
+            left: 20px;
+            font-size: 25px;
+
+
+        }
+
+        p {
+            position: absolute;
+            left: 20px;
+            top: 100px;
+        }
+    }
+}
+
+.join {
+    position: relative;
+
+    img {
+        width: 100%;
+        height: 140vh;
+        opacity: 0.7;
+    }
+
+    .text {
+        position: absolute;
+        top: 350px;
+        left: 350px;
+        text-transform: uppercase;
+        font-weight: bolder;
+        font-size: 50px;
+        color: white;
+
+
+    }
+
+    p {
+        position: absolute;
+        top: 400px;
+        left: 290px;
+        text-transform: capitalize;
+        font-size: 20px;
+        color: white;
+        font-weight: bold;
+    }
+
+    button {
+        background-color: orange;
+        color: black;
+        position: absolute;
+        top: 450px;
+        left: 700px;
+        border: 1px solid black;
+        font-size: 20px;
+        font-weight: bold;
+        text-transform: capitalize;
+        padding: 10px 10px;
+        text-align: center;
+    }
+
+}
+
+footer {
+    width: 100%;
+    height: 300px;
+    background-color: rgb(33, 39, 58);
+    position: relative;
+
+    p {
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    ul {
+        display: flex;
+        list-style: none;
+        
+        justify-content: center;
+        
+
+        li {
+        padding: 10px;
+        margin-left: 150px;
+       
+
+            a {
+                text-decoration: none;
+                color: white;
+                text-transform: uppercase;
+                font-size: 25px;
+                position: absolute;
+                left:720px;
+                
+               
+            }
+
+            .details {
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 100px;
+                left:1px;
+               
+              
+
+            }
+            .icons3{
+                text-align: center;
+                color: white;
+                font-size: 30px;
+                position: absolute;
+                top:180px;
+                left: 710px;
+            }
+           
+        }
+    }
+
+}
